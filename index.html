@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Selling Vita Dream to Vinhomes — GTM &amp; Land-and-Expand Playbook</title>
+  <style>
+    :root {
+      --bg: #fafaf9;
+      --surface: #ffffff;
+      --surface-alt: #f5f5f4;
+      --border: #e7e5e4;
+      --text: #1c1917;
+      --muted: #57534e;
+      --navy: #0f2942;
+      --navy-bg: #eff6ff;
+      --gold: #a16207;
+      --gold-bg: #fefce8;
+      --teal: #0f766e;
+      --teal-bg: #f0fdfa;
+      --red: #b91c1c;
+      --red-bg: #fef2f2;
+      --radius: 12px;
+      --maxw: 960px;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.58;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      max-width: var(--maxw);
+      margin: 0 auto;
+      padding: 36px 20px 72px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--navy);
+      background: var(--navy-bg);
+      border: 1px solid #bfdbfe;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: clamp(26px, 3.8vw, 38px);
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      margin: 0 0 10px;
+    }
+
+    .lead {
+      font-size: 16.5px;
+      color: var(--muted);
+      margin: 0 0 20px;
+      max-width: 790px;
+    }
+
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 13px;
+      color: var(--muted);
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 26px;
+    }
+    .meta-bar a { color: var(--teal); text-decoration: none; font-weight: 500; }
+    .meta-bar a:hover { text-decoration: underline; }
+
+    h2 {
+      font-size: 20px;
+      letter-spacing: -0.015em;
+      margin: 34px 0 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .sec-num {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 2px 7px;
+    }
+
+    p { margin: 0 0 14px; }
+
+    .callout {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--red);
+      border-radius: var(--radius);
+      padding: 15px 18px;
+      margin: 16px 0;
+    }
+    .callout.teal { border-left-color: var(--teal); background: var(--teal-bg); }
+    .callout.gold { border-left-color: var(--gold); background: var(--gold-bg); }
+    .callout strong { display: block; margin-bottom: 4px; font-size: 15px; }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 14px;
+      margin: 14px 0;
+    }
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      margin: 14px 0;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+    }
+    .card.navy { border-top-color: var(--navy); }
+    .card.teal { border-top-color: var(--teal); }
+    .card.gold { border-top-color: var(--gold); }
+    .card h3 { margin: 4px 0 6px; font-size: 15px; line-height: 1.3; }
+    .card p, .card li { font-size: 13.5px; color: var(--muted); }
+    .card ul { margin: 6px 0 0; padding-left: 18px; }
+    .card li { margin-bottom: 4px; }
+
+    .tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    .tag.navy { background: var(--navy-bg); color: var(--navy); }
+    .tag.teal { background: var(--teal-bg); color: var(--teal); }
+    .tag.gold { background: var(--gold-bg); color: var(--gold); }
+    .tag.red { background: var(--red-bg); color: var(--red); }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      margin: 14px 0;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      background: var(--surface-alt);
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    tr:last-child td { border-bottom: none; }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12px;
+      background: var(--surface-alt);
+      padding: 1.5px 5px;
+      border-radius: 5px;
+    }
+
+    /* Interactive ROI & Expansion Calculator */
+    .calc-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      margin: 16px 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+    .presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 16px;
+    }
+    .pbtn {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--muted);
+      padding: 7px 12px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .pbtn.active { background: var(--navy); color: #fff; border-color: var(--navy); }
+
+    .sliders {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .s-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .s-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      margin-bottom: 6px;
+    }
+    .s-head strong { color: var(--navy); }
+    .s-item input[type="range"] { width: 100%; accent-color: var(--navy); }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+    }
+    .kpi {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 13px 15px;
+    }
+    .kpi .v { font-size: 22px; font-weight: 700; letter-spacing: -0.02em; color: var(--teal); }
+    .kpi .v.navy { color: var(--navy); }
+    .kpi .l { font-size: 12px; color: var(--muted); margin-top: 3px; }
+
+    footer {
+      margin-top: 44px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    footer a { color: var(--teal); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="eyebrow">Day 5 · Enterprise GTM — Selling Vita Dream to Vinhomes</div>
+    <h1>Don't Sell AI Architecture — Sell Vinhomes' Policy-to-Market &amp; F1 Dealer Compliance Engine</h1>
+    <p class="lead">
+      How to land <strong>Vinhomes</strong> in 14 days without triggering brand/legal resistance, lock in weekly repeat usage across 20+ mega-townships, and expand 10× into their 60+ F1 distribution agencies using Vita Dream's real product primitives (<code>/resources/brand</code>, <code>Workflows</code>, <code>Phê duyệt</code>, and <code>Dispatch MCP</code>).
+    </p>
+    <div class="meta-bar">
+      <span><strong>Author:</strong> Lê Thanh Tùng</span>
+      <span><strong>Target Brand:</strong> Vinhomes (Vingroup)</span>
+      <span><strong>Grounded in real Dream specs:</strong> 258 cr/static · ~4,200 cr/batch workflow · Approval Queue</span>
+    </div>
+
+    <!-- SECTION 1: THE WEDGE & DROPPED ASSUMPTION -->
+    <h2><span class="sec-num">01</span> The Wedge (and the Assumption We Drop)</h2>
+    <div class="callout">
+      <strong>Drop the obvious pitch: "Use AI to generate architectural 3D renders or Hero TVCs."</strong>
+      Real estate buyers and Vinhomes' brand directors immediately reject hallucinated buildings, warped facades, or inaccurate floorplans. Pitching Dream as a "3D CGI replacement" dies in Legal/Brand review on Day 1.
+    </div>
+    <div class="callout teal">
+      <strong>The Real Recurring Pain: Weekly Sales-Policy Adaptation &amp; F1 Dealer Brand Chaos</strong>
+      Vinhomes operates <strong>20+ active mega-townships</strong> (Ocean City, Grand Park, Smart City, Global Gate, Royal Island…) where sales policies (0% interest windows, early-payment discounts, weekend launch events) change <strong>every week</strong>, and <strong>60+ F1 distribution agencies</strong> need localized Facebook, Zalo OA, TikTok, and standee creatives immediately. Today, HQ agencies take <strong>3–5 days</strong> to resize and localize one policy update — so F1 brokers hack off-brand Canva posts with wrong Navy/Gold hex codes, stretched logos, and outdated legal disclaimers.
+    </div>
+
+    <!-- SECTION 2: HOW WE SELL (BUYING COMMITTEE + 14-DAY PILOT) -->
+    <h2><span class="sec-num">02</span> How We Sell: Map the Buying Committee &amp; Run a Zero-Risk 14-Day Shadow Pilot</h2>
+    <div class="grid-2">
+      <div class="card navy">
+        <span class="tag navy">Buying Committee Mapping</span>
+        <h3>3 Stakeholders, 3 Different Pitches</h3>
+        <ul>
+          <li><strong>Project Marketing Director (Champion):</strong> <em>"Turn Monday's sales-policy update into 24 localized persona ads before Monday lunch — not Thursday."</em></li>
+          <li><strong>Brand &amp; Legal Compliance (Blocker → Ally):</strong> <em>"Upload only approved 3D renders into <code>/resources/brand/</code>, lock mandatory legal footers, and gate every F1 dealer export through <code>Phê duyệt</code>."</em></li>
+          <li><strong>Performance &amp; Dealer Ops Lead (Daily User):</strong> <em>"1 Workflow batch outputs 1:1 Facebook, 9:16 Reels, and Zalo OA variants for 3 buyer personas in 1 click."</em></li>
+        </ul>
+      </div>
+      <div class="card teal">
+        <span class="tag teal">Closing Motion · 14-Day Shadow Pilot</span>
+        <h3>Prove It on 1 Live Mega-Project First</h3>
+        <ul>
+          <li><strong>Scope:</strong> Pick <strong>1 active township</strong> (e.g., Vinhomes Global Gate) for 1 real sales-policy sprint.</li>
+          <li><strong>Setup (Day 1–2):</strong> Forward-deployed AI Creative Partner ingests official 3D renders, Navy/Gold guidelines, and legal footers into Dream's <code>/resources/brand/</code> + builds <strong>3 reusable Workflows</strong>.</li>
+          <li><strong>Head-to-Head Test (Day 3–14):</strong> Run Dream's 24 ad variants alongside their agency's control batch on Meta/Zalo.</li>
+          <li><strong>Sign-off Gate:</strong> Turnaround <strong>&lt;2 hrs</strong> (vs 4 days), <strong>100% legal/brand compliance</strong>, <strong>≥60% lower cost/asset</strong>, and CPL parity or win.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- SECTION 3: HOW THEY COME BACK & EXPAND -->
+    <h2><span class="sec-num">03</span> Retention &amp; 10× Expansion Ladder (Why They Never Churn)</h2>
+    <p>
+      One-off AI tools die after the first launch novelty wears off. We make Vinhomes come back <strong>every week</strong> by tying Dream to their recurring sales cadence and expanding along <strong>4 compounding axes</strong>:
+    </p>
+    <div class="grid-4">
+      <div class="card navy">
+        <span class="tag navy">Stage 1 · Wks 1–4</span>
+        <h3>Land: 1 Township</h3>
+        <p>Weekly Policy-Update &amp; Weekend-Event Workflows for 1 flagship project (static 1:1 / 9:16 / Zalo).</p>
+        <p style="margin-top:6px;"><strong>Habit lock:</strong> Tied to Monday morning policy memo.</p>
+      </div>
+      <div class="card teal">
+        <span class="tag teal">Stage 2 · Mo 2–3</span>
+        <h3>Horizontal: 10+ Townships</h3>
+        <p>Clone the proven Playbooks into separate Brand Workspaces per mega-township (each with its own locked 3D assets).</p>
+        <p style="margin-top:6px;"><strong>Multiplier:</strong> 4–6× monthly credits.</p>
+      </div>
+      <div class="card gold">
+        <span class="tag gold">Stage 3 · Mo 4–5</span>
+        <h3>Format: Motion &amp; Reels</h3>
+        <p>Upgrade from static banners (<code>258 cr</code>) to localized 9:16 project-walkthrough Reels &amp; Vietnamese voiceover Workflows (<code>~4,200 cr</code>).</p>
+        <p style="margin-top:6px;"><strong>Multiplier:</strong> Higher ROAS + 3× credit/campaign.</p>
+      </div>
+      <div class="card navy">
+        <span class="tag navy">Stage 4 · Mo 6+</span>
+        <h3>Ecosystem: 60+ F1 Dealers</h3>
+        <p>Roll out <strong>Template-Locked F1 Dealer Seats</strong> gated by HQ <code>Phê duyệt</code> + connect <code>Dispatch MCP</code> to Vinhomes' CRM policy feed.</p>
+        <p style="margin-top:6px;"><strong>Multiplier:</strong> 10× seats + deep switching cost.</p>
+      </div>
+    </div>
+
+    <!-- SECTION 4: INTERACTIVE LAND-AND-EXPAND CALCULATOR -->
+    <h2><span class="sec-num">04</span> Interactive Land-and-Expand ROI &amp; Dream Credit Model</h2>
+    <p style="color:var(--muted);font-size:14px;margin-top:0;">
+      Click a growth stage preset or drag the sliders to model Vinhomes' monthly creative volume, turnaround time saved, and Dream credit expansion (anchored to real measured Dream pricing: <code>258 cr</code> per static asset, <code>4,200 cr</code> per multi-node video/batch workflow).
+    </p>
+
+    <div class="calc-box">
+      <div class="presets">
+        <button class="pbtn active" onclick="applyPreset(0, this)">Stage 1: 1-Project Pilot</button>
+        <button class="pbtn" onclick="applyPreset(1, this)">Stage 2: 8 Townships</button>
+        <button class="pbtn" onclick="applyPreset(2, this)">Stage 3: + Weekly Reels Workflows</button>
+        <button class="pbtn" onclick="applyPreset(3, this)">Stage 4: Full Ecosystem (15 Projects + 60 F1 Dealers)</button>
+      </div>
+
+      <div class="sliders">
+        <div class="s-item">
+          <div class="s-head"><span>Active Vinhomes Townships</span><strong id="v-proj">1</strong></div>
+          <input type="range" id="s-proj" min="1" max="20" step="1" value="1" oninput="calc()" />
+        </div>
+        <div class="s-item">
+          <div class="s-head"><span>Weekly Static Variants / Project</span><strong id="v-stat">20</strong></div>
+          <input type="range" id="s-stat" min="8" max="60" step="4" value="20" oninput="calc()" />
+        </div>
+        <div class="s-item">
+          <div class="s-head"><span>Weekly Video/Batch Workflows / Project</span><strong id="v-wf">1</strong></div>
+          <input type="range" id="s-wf" min="0" max="6" step="1" value="1" oninput="calc()" />
+        </div>
+        <div class="s-item">
+          <div class="s-head"><span>F1 Dealer Agencies Onboarded</span><strong id="v-f1">0</strong></div>
+          <input type="range" id="s-f1" min="0" max="60" step="5" value="0" oninput="calc()" />
+        </div>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi">
+          <div class="v navy" id="k-assets">84</div>
+          <div class="l">Compliant Creatives / Month</div>
+        </div>
+        <div class="kpi">
+          <div class="v" id="k-credits">37.4K cr</div>
+          <div class="l">Monthly Dream Credit Consumption</div>
+        </div>
+        <div class="kpi">
+          <div class="v" id="k-hours">126 hrs</div>
+          <div class="l">Agency / Designer Hours Saved / Mo</div>
+        </div>
+        <div class="kpi">
+          <div class="v navy" id="k-save">$3,780 / mo</div>
+          <div class="l">Est. Adaptation Spend Saved (at $45/asset)</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 5: ANTI-CHURN & OBJECTION BATTLECARD -->
+    <h2><span class="sec-num">05</span> Anti-Churn Instrumentation &amp; Objection Battlecard</h2>
+    <table>
+      <thead>
+        <tr><th>Enterprise Risk / Objection</th><th>What Kills Most AI Vendors</th><th>Our Concrete Counter-Play on Dream</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>"AI will hallucinate our buildings or break real estate law."</strong></td>
+          <td>Demoing text-to-image buildings from scratch.</td>
+          <td>Strict <strong>Approved-Asset-Only</strong> mode in <code>/resources/brand/assets/INDEX.tsv</code> + locked Vietnamese legal footer + mandatory <code>Phê duyệt</code> gate before export.</td>
+        </tr>
+        <tr>
+          <td><strong>"We already pay agencies and have Canva."</strong></td>
+          <td>Trying to rip-and-replace Hero TVC agencies.</td>
+          <td>Co-exist: agencies own Hero 3D CGI &amp; TVC; Dream eliminates the <strong>4-day adaptation tax</strong> for weekly policy changes &amp; F1 dealer localization.</td>
+        </tr>
+        <tr>
+          <td><strong>"Teams tried AI once, then went back to old habits."</strong></td>
+          <td>Tracking vanity logins instead of workflow adoption.</td>
+          <td>Track <strong>Weekly Approved Campaigns / Project</strong> &amp; <strong>% F1 Exports via Dream</strong>. Trigger Customer Success intervention if a township misses 2 consecutive Monday policy sprints.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="callout gold">
+      <strong>Product Gaps Dream Should Ship to Seal the Vinhomes Deal (Connecting Days 1–4)</strong>
+      (1) <strong>Template-Locked F1 Dealer Roles</strong> (can swap policy/contact text &amp; run approved Workflows, cannot edit Brand Guidelines or bypass <code>Phê duyệt</code>); (2) <strong>Shared Cross-Session Approved Gallery</strong> (fixing the Day 2 isolation gap so every session sees HQ-approved 3D renders); (3) <strong>Dispatch Receipts + Org Credit Caps</strong> (Day 1) so Vinhomes HQ can allocate monthly credit budgets per township &amp; F1 agency.
+    </div>
+
+    <footer>
+      <span>Day 5 · Sell Dream to a Vin Brand (Vinhomes) · Lê Thanh Tùng</span>
+      <span>
+        <a href="https://github.com/griin-03/dream-vinhomes-gtm" target="_blank" rel="noopener">GitHub Repo ↗</a> ·
+        <a href="https://griin-03.github.io/dream-dispatch-levelup/" target="_blank" rel="noopener">Day 1 ↗</a> ·
+        <a href="https://griin-03.github.io/dream-agent-harness/" target="_blank" rel="noopener">Day 2 ↗</a> ·
+        <a href="https://griin-03.github.io/dream-video-eval/" target="_blank" rel="noopener">Day 3 ↗</a> ·
+        <a href="https://griin-03.github.io/dream-self-correcting-pipeline/" target="_blank" rel="noopener">Day 4 ↗</a>
+      </span>
+    </footer>
+  </div>
+
+  <script>
+    const PRESETS = [
+      { proj: 1, stat: 20, wf: 1, f1: 0 },
+      { proj: 8, stat: 24, wf: 1, f1: 10 },
+      { proj: 10, stat: 28, wf: 3, f1: 25 },
+      { proj: 15, stat: 32, wf: 4, f1: 60 },
+    ];
+
+    function applyPreset(idx, btn) {
+      const p = PRESETS[idx];
+      document.getElementById('s-proj').value = p.proj;
+      document.getElementById('s-stat').value = p.stat;
+      document.getElementById('s-wf').value = p.wf;
+      document.getElementById('s-f1').value = p.f1;
+      document.querySelectorAll('.pbtn').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      calc();
+    }
+
+    function calc() {
+      const proj = +document.getElementById('s-proj').value;
+      const stat = +document.getElementById('s-stat').value;
+      const wf = +document.getElementById('s-wf').value;
+      const f1 = +document.getElementById('s-f1').value;
+
+      document.getElementById('v-proj').textContent = proj;
+      document.getElementById('v-stat').textContent = stat;
+      document.getElementById('v-wf').textContent = wf;
+      document.getElementById('v-f1').textContent = f1;
+
+      // Monthly calculations (4 weeks/mo; each F1 dealer generates ~8 compliant localized assets/mo)
+      const monthlyStatic = proj * stat * 4 + f1 * 8;
+      const monthlyWf = proj * wf * 4;
+      const totalAssets = monthlyStatic + monthlyWf * 4; // 1 batch workflow ~ 4 localized reels/assets
+
+      // Grounded in real Dream credit measurements: 258 cr/static, 4,200 cr/workflow
+      const monthlyCredits = monthlyStatic * 258 + monthlyWf * 4200;
+      const hoursSaved = Math.round(totalAssets * 1.5);
+      const dollarsSaved = Math.round(totalAssets * 45);
+
+      document.getElementById('k-assets').textContent = totalAssets.toLocaleString();
+      document.getElementById('k-credits').textContent =
+        monthlyCredits >= 1000000
+          ? (monthlyCredits / 1000000).toFixed(2) + 'M cr'
+          : (monthlyCredits / 1000).toFixed(1) + 'K cr';
+      document.getElementById('k-hours').textContent = hoursSaved.toLocaleString() + ' hrs';
+      document.getElementById('k-save').textContent = '$' + dollarsSaved.toLocaleString() + ' / mo';
+    }
+
+    calc();
+  </script>
+</body>
+</html>
